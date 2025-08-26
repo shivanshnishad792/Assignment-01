@@ -1,0 +1,104 @@
+[3:30 pm, 26/08/2025] Shivansh : <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Webpage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Webpage</h1>
+        <span class="name">shivansh 5b.tech cse</span>
+    </header>
+
+    <!-- Sidebar + Main Content -->
+    <div class="container">
+        <nav class="sidebar">
+            <ul>
+                <lia href="#">About me</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Experience</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h2>Welcome to My page</h2>
+        </m…
+[2:58 pm, 26/08/2025] shivansh : /* Reset default margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: #7ed957;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    position: relative;
+}
+
+header .name {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 16px;
+}
+
+/* Sidebar */
+.container {
+    display: flex;
+    min-height: calc(100vh - 120px); /* header + footer height */
+}
+
+.sidebar {
+    background-color: #b3e5fc;
+    padding: 20px;
+    width: 200px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin: 15px 0;
+}
+
+.sidebar ul li a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    padding: 20px;
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #0b0b33;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer .links a {
+    color: #4fa8ff;
+    text-decoration: none;
+}
+
+footer .links a:hover {
+    text-decoration: underline;
+}
+     
